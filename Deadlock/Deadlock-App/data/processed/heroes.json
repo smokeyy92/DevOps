@@ -11,12 +11,12 @@
       "melee"
     ],
     "stats": {
-      "winrate": 0.505258,
-      "pickrate": 0.031389,
-      "avg_kills": 6.448,
-      "avg_deaths": 6.996,
-      "avg_assists": 13.271,
-      "games": 6371
+      "winrate": 0.507293,
+      "pickrate": 0.031648,
+      "avg_kills": 6.419,
+      "avg_deaths": 6.982,
+      "avg_assists": 13.286,
+      "games": 6239
     },
     "abilities": [
       "Shoulder Charge",
@@ -37,12 +37,12 @@
       "agile"
     ],
     "stats": {
-      "winrate": 0.486557,
-      "pickrate": 0.048929,
-      "avg_kills": 7.941,
-      "avg_deaths": 6.508,
-      "avg_assists": 13.639,
-      "games": 9931
+      "winrate": 0.48582,
+      "pickrate": 0.048114,
+      "avg_kills": 7.954,
+      "avg_deaths": 6.483,
+      "avg_assists": 13.612,
+      "games": 9485
     },
     "abilities": [
       "Ability 147493976",
@@ -63,12 +63,12 @@
       "range"
     ],
     "stats": {
-      "winrate": 0.463106,
-      "pickrate": 0.028778,
-      "avg_kills": 6.226,
-      "avg_deaths": 8.154,
-      "avg_assists": 14.587,
-      "games": 5841
+      "winrate": 0.460696,
+      "pickrate": 0.028716,
+      "avg_kills": 6.242,
+      "avg_deaths": 8.128,
+      "avg_assists": 14.575,
+      "games": 5661
     },
     "abilities": [
       "Hook",
@@ -90,12 +90,12 @@
       "engage"
     ],
     "stats": {
-      "winrate": 0.469326,
-      "pickrate": 0.014697,
-      "avg_kills": 5.903,
-      "avg_deaths": 7.58,
-      "avg_assists": 12.955,
-      "games": 2983
+      "winrate": 0.464986,
+      "pickrate": 0.014487,
+      "avg_kills": 5.902,
+      "avg_deaths": 7.62,
+      "avg_assists": 12.949,
+      "games": 2856
     },
     "abilities": [
       "Bashdown",
@@ -116,12 +116,12 @@
       "melee"
     ],
     "stats": {
-      "winrate": 0.52899,
-      "pickrate": 0.039174,
-      "avg_kills": 8.614,
-      "avg_deaths": 6.405,
-      "avg_assists": 14.427,
-      "games": 7951
+      "winrate": 0.530662,
+      "pickrate": 0.039374,
+      "avg_kills": 8.611,
+      "avg_deaths": 6.406,
+      "avg_assists": 14.453,
+      "games": 7762
     },
     "abilities": [
       "Leaping Slash",
@@ -143,12 +143,12 @@
       "mage"
     ],
     "stats": {
-      "winrate": 0.530928,
-      "pickrate": 0.040144,
+      "winrate": 0.530933,
+      "pickrate": 0.039029,
       "avg_kills": 7.243,
-      "avg_deaths": 5.994,
-      "avg_assists": 14.2,
-      "games": 8148
+      "avg_deaths": 5.985,
+      "avg_assists": 14.16,
+      "games": 7694
     },
     "abilities": [
       "Light Eater",
@@ -169,12 +169,12 @@
       "utility"
     ],
     "stats": {
-      "winrate": 0.524438,
-      "pickrate": 0.043647,
-      "avg_kills": 8.261,
-      "avg_deaths": 8.031,
+      "winrate": 0.522748,
+      "pickrate": 0.043706,
+      "avg_kills": 8.269,
+      "avg_deaths": 8.034,
       "avg_assists": 14.537,
-      "games": 8859
+      "games": 8616
     },
     "abilities": [
       "Warp Stone",
@@ -195,12 +195,12 @@
       "team"
     ],
     "stats": {
-      "winrate": 0.533878,
-      "pickrate": 0.018688,
-      "avg_kills": 3.94,
-      "avg_deaths": 6.411,
-      "avg_assists": 16.03,
-      "games": 3793
+      "winrate": 0.536474,
+      "pickrate": 0.018845,
+      "avg_kills": 3.931,
+      "avg_deaths": 6.384,
+      "avg_assists": 16.078,
+      "games": 3715
     },
     "abilities": [
       "Kinetic Pulse",
@@ -222,12 +222,12 @@
       "damage"
     ],
     "stats": {
-      "winrate": 0.523364,
-      "pickrate": 0.021087,
-      "avg_kills": 5.467,
-      "avg_deaths": 7.115,
-      "avg_assists": 12.297,
-      "games": 4280
+      "winrate": 0.525995,
+      "pickrate": 0.020783,
+      "avg_kills": 5.443,
+      "avg_deaths": 7.096,
+      "avg_assists": 12.293,
+      "games": 4097
     },
     "abilities": [
       "Grasping Hands",
@@ -247,12 +247,12 @@
       "slow"
     ],
     "stats": {
-      "winrate": 0.467305,
-      "pickrate": 0.014919,
-      "avg_kills": 7.941,
-      "avg_deaths": 5.835,
-      "avg_assists": 13.026,
-      "games": 3028
+      "winrate": 0.471769,
+      "pickrate": 0.014914,
+      "avg_kills": 7.934,
+      "avg_deaths": 5.817,
+      "avg_assists": 13.047,
+      "games": 2940
     },
     "abilities": [
       "Guided Owl",
@@ -273,12 +273,12 @@
       "damage"
     ],
     "stats": {
-      "winrate": 0.506399,
-      "pickrate": 0.03773,
-      "avg_kills": 7.787,
-      "avg_deaths": 7.055,
-      "avg_assists": 11.496,
-      "games": 7658
+      "winrate": 0.504772,
+      "pickrate": 0.037735,
+      "avg_kills": 7.767,
+      "avg_deaths": 7.045,
+      "avg_assists": 11.456,
+      "games": 7439
     },
     "abilities": [
       "Smoke Bomb",
@@ -299,12 +299,12 @@
       "mobility"
     ],
     "stats": {
-      "winrate": 0.4558,
-      "pickrate": 0.013209,
-      "avg_kills": 6.13,
-      "avg_deaths": 6.89,
-      "avg_assists": 15.823,
-      "games": 2681
+      "winrate": 0.44894,
+      "pickrate": 0.013164,
+      "avg_kills": 6.095,
+      "avg_deaths": 6.918,
+      "avg_assists": 15.711,
+      "games": 2595
     },
     "abilities": [
       "Lasso",
@@ -325,12 +325,12 @@
       "fire"
     ],
     "stats": {
-      "winrate": 0.456317,
-      "pickrate": 0.015677,
-      "avg_kills": 6.58,
-      "avg_deaths": 7.062,
-      "avg_assists": 10.595,
-      "games": 3182
+      "winrate": 0.453282,
+      "pickrate": 0.01569,
+      "avg_kills": 6.586,
+      "avg_deaths": 7.07,
+      "avg_assists": 10.608,
+      "games": 3093
     },
     "abilities": [
       "Catalyst",
@@ -351,12 +351,12 @@
       "carry"
     ],
     "stats": {
-      "winrate": 0.541958,
-      "pickrate": 0.033818,
-      "avg_kills": 4.305,
-      "avg_deaths": 5.823,
-      "avg_assists": 15.421,
-      "games": 6864
+      "winrate": 0.538623,
+      "pickrate": 0.033885,
+      "avg_kills": 4.272,
+      "avg_deaths": 5.814,
+      "avg_assists": 15.437,
+      "games": 6680
     },
     "abilities": [
       "Kudzu Bomb",
@@ -377,12 +377,12 @@
       "team"
     ],
     "stats": {
-      "winrate": 0.488766,
-      "pickrate": 0.0125,
-      "avg_kills": 3.466,
-      "avg_deaths": 6.036,
-      "avg_assists": 15.651,
-      "games": 2537
+      "winrate": 0.489353,
+      "pickrate": 0.012387,
+      "avg_kills": 3.497,
+      "avg_deaths": 6.039,
+      "avg_assists": 15.67,
+      "games": 2442
     },
     "abilities": [
       "Frost Grenade",
@@ -403,12 +403,12 @@
       "damage"
     ],
     "stats": {
-      "winrate": 0.489441,
-      "pickrate": 0.017264,
-      "avg_kills": 6.182,
-      "avg_deaths": 6.558,
-      "avg_assists": 11.648,
-      "games": 3504
+      "winrate": 0.488839,
+      "pickrate": 0.017952,
+      "avg_kills": 6.188,
+      "avg_deaths": 6.544,
+      "avg_assists": 11.663,
+      "games": 3539
     },
     "abilities": [
       "Life Drain",
@@ -429,12 +429,12 @@
       "aoe"
     ],
     "stats": {
-      "winrate": 0.499797,
-      "pickrate": 0.048471,
-      "avg_kills": 6.804,
-      "avg_deaths": 6.47,
-      "avg_assists": 15.219,
-      "games": 9838
+      "winrate": 0.499321,
+      "pickrate": 0.048591,
+      "avg_kills": 6.779,
+      "avg_deaths": 6.475,
+      "avg_assists": 15.215,
+      "games": 9579
     },
     "abilities": [
       "Ground Strike",
@@ -455,12 +455,12 @@
       "support"
     ],
     "stats": {
-      "winrate": 0.551667,
-      "pickrate": 0.014781,
-      "avg_kills": 5.076,
-      "avg_deaths": 5.963,
-      "avg_assists": 12.926,
-      "games": 3000
+      "winrate": 0.549286,
+      "pickrate": 0.014924,
+      "avg_kills": 5.098,
+      "avg_deaths": 5.961,
+      "avg_assists": 12.94,
+      "games": 2942
     },
     "abilities": [
       "Medicinal Specter",
@@ -482,12 +482,12 @@
       "damage"
     ],
     "stats": {
-      "winrate": 0.475017,
-      "pickrate": 0.022383,
-      "avg_kills": 7.822,
-      "avg_deaths": 5.912,
-      "avg_assists": 11.875,
-      "games": 4543
+      "winrate": 0.473162,
+      "pickrate": 0.022492,
+      "avg_kills": 7.831,
+      "avg_deaths": 5.89,
+      "avg_assists": 11.824,
+      "games": 4434
     },
     "abilities": [
       "Rake",
@@ -508,12 +508,12 @@
       "displacement"
     ],
     "stats": {
-      "winrate": 0.436213,
-      "pickrate": 0.018422,
-      "avg_kills": 6.614,
-      "avg_deaths": 6.446,
-      "avg_assists": 10.643,
-      "games": 3739
+      "winrate": 0.429781,
+      "pickrate": 0.018566,
+      "avg_kills": 6.607,
+      "avg_deaths": 6.458,
+      "avg_assists": 10.558,
+      "games": 3660
     },
     "abilities": [
       "Fire Scarabs",
@@ -534,12 +534,12 @@
       "melee"
     ],
     "stats": {
-      "winrate": 0.529735,
-      "pickrate": 0.034961,
-      "avg_kills": 5.192,
-      "avg_deaths": 6.723,
-      "avg_assists": 16.541,
-      "games": 7096
+      "winrate": 0.529007,
+      "pickrate": 0.035412,
+      "avg_kills": 5.176,
+      "avg_deaths": 6.729,
+      "avg_assists": 16.529,
+      "games": 6981
     },
     "abilities": [
       "Scorn",
@@ -561,12 +561,12 @@
       "team"
     ],
     "stats": {
-      "winrate": 0.502709,
-      "pickrate": 0.020915,
-      "avg_kills": 2.6,
-      "avg_deaths": 5.413,
-      "avg_assists": 17.628,
-      "games": 4245
+      "winrate": 0.503956,
+      "pickrate": 0.021158,
+      "avg_kills": 2.583,
+      "avg_deaths": 5.409,
+      "avg_assists": 17.624,
+      "games": 4171
     },
     "abilities": [
       "Bookwyrm",
@@ -587,12 +587,12 @@
       "range"
     ],
     "stats": {
-      "winrate": 0.473692,
-      "pickrate": 0.03371,
+      "winrate": 0.475809,
+      "pickrate": 0.03355,
       "avg_kills": 5.645,
-      "avg_deaths": 7.299,
-      "avg_assists": 15.574,
-      "games": 6842
+      "avg_deaths": 7.302,
+      "avg_assists": 15.609,
+      "games": 6614
     },
     "abilities": [
       "Kinetic Carbine",
@@ -613,12 +613,12 @@
       "damage"
     ],
     "stats": {
-      "winrate": 0.494757,
-      "pickrate": 0.023023,
-      "avg_kills": 6.885,
-      "avg_deaths": 6.894,
-      "avg_assists": 13.022,
-      "games": 4673
+      "winrate": 0.494843,
+      "pickrate": 0.023116,
+      "avg_kills": 6.855,
+      "avg_deaths": 6.884,
+      "avg_assists": 13.026,
+      "games": 4557
     },
     "abilities": [
       "Barrage",
@@ -640,12 +640,12 @@
       "team"
     ],
     "stats": {
-      "winrate": 0.447831,
-      "pickrate": 0.033951,
-      "avg_kills": 3.305,
-      "avg_deaths": 5.587,
-      "avg_assists": 16.581,
-      "games": 6891
+      "winrate": 0.447951,
+      "pickrate": 0.033916,
+      "avg_kills": 3.304,
+      "avg_deaths": 5.589,
+      "avg_assists": 16.544,
+      "games": 6686
     },
     "abilities": [
       "Pillow Toss",
@@ -666,12 +666,12 @@
       "lightning"
     ],
     "stats": {
-      "winrate": 0.537026,
-      "pickrate": 0.024817,
-      "avg_kills": 5.931,
-      "avg_deaths": 6.495,
+      "winrate": 0.538863,
+      "pickrate": 0.025257,
+      "avg_kills": 5.939,
+      "avg_deaths": 6.496,
       "avg_assists": 12.025,
-      "games": 5037
+      "games": 4979
     },
     "abilities": [
       "Static Charge",
@@ -692,12 +692,12 @@
       "brawler"
     ],
     "stats": {
-      "winrate": 0.454382,
-      "pickrate": 0.030133,
-      "avg_kills": 8.644,
-      "avg_deaths": 7.457,
-      "avg_assists": 11.617,
-      "games": 6116
+      "winrate": 0.452761,
+      "pickrate": 0.030228,
+      "avg_kills": 8.621,
+      "avg_deaths": 7.489,
+      "avg_assists": 11.633,
+      "games": 5959
     },
     "abilities": [
       "Serrated Knives",
@@ -719,12 +719,12 @@
       "damage"
     ],
     "stats": {
-      "winrate": 0.521852,
-      "pickrate": 0.039794,
-      "avg_kills": 7.517,
-      "avg_deaths": 6.861,
-      "avg_assists": 13.809,
-      "games": 8077
+      "winrate": 0.524873,
+      "pickrate": 0.038851,
+      "avg_kills": 7.502,
+      "avg_deaths": 6.828,
+      "avg_assists": 13.84,
+      "games": 7659
     },
     "abilities": [
       "Slam Fire",
@@ -745,12 +745,12 @@
       "magic"
     ],
     "stats": {
-      "winrate": 0.470154,
-      "pickrate": 0.014032,
-      "avg_kills": 5.152,
-      "avg_deaths": 5.614,
-      "avg_assists": 13.607,
-      "games": 2848
+      "winrate": 0.463636,
+      "pickrate": 0.01395,
+      "avg_kills": 5.173,
+      "avg_deaths": 5.645,
+      "avg_assists": 13.559,
+      "games": 2750
     },
     "abilities": [
       "Rabbit Hex",
@@ -767,12 +767,12 @@
     "role": "unknown",
     "tags": [],
     "stats": {
-      "winrate": 0.479859,
-      "pickrate": 0.01957,
-      "avg_kills": 4.634,
-      "avg_deaths": 5.184,
-      "avg_assists": 14.088,
-      "games": 3972
+      "winrate": 0.483428,
+      "pickrate": 0.019591,
+      "avg_kills": 4.64,
+      "avg_deaths": 5.178,
+      "avg_assists": 14.127,
+      "games": 3862
     },
     "abilities": [
       "Ability 103496908",
@@ -794,12 +794,12 @@
       "crowd control"
     ],
     "stats": {
-      "winrate": 0.51579,
-      "pickrate": 0.051639,
-      "avg_kills": 7.914,
-      "avg_deaths": 6.93,
-      "avg_assists": 11.557,
-      "games": 10481
+      "winrate": 0.514855,
+      "pickrate": 0.051391,
+      "avg_kills": 7.926,
+      "avg_deaths": 6.923,
+      "avg_assists": 11.541,
+      "games": 10131
     },
     "abilities": [
       "Consecrating Grenade",
@@ -821,12 +821,12 @@
       "spirit"
     ],
     "stats": {
-      "winrate": 0.510452,
-      "pickrate": 0.015791,
-      "avg_kills": 6.038,
-      "avg_deaths": 5.944,
-      "avg_assists": 10.366,
-      "games": 3205
+      "winrate": 0.514304,
+      "pickrate": 0.015781,
+      "avg_kills": 6.036,
+      "avg_deaths": 5.955,
+      "avg_assists": 10.426,
+      "games": 3111
     },
     "abilities": [
       "Pain Battery",
@@ -847,12 +847,12 @@
       "assassin"
     ],
     "stats": {
-      "winrate": 0.495226,
-      "pickrate": 0.020126,
-      "avg_kills": 8.371,
-      "avg_deaths": 6.276,
-      "avg_assists": 12.998,
-      "games": 4085
+      "winrate": 0.497749,
+      "pickrate": 0.02028,
+      "avg_kills": 8.399,
+      "avg_deaths": 6.283,
+      "avg_assists": 13.006,
+      "games": 3998
     },
     "abilities": [
       "Stake",
@@ -873,12 +873,12 @@
       "aoe"
     ],
     "stats": {
-      "winrate": 0.512574,
-      "pickrate": 0.018417,
-      "avg_kills": 5.349,
+      "winrate": 0.511811,
+      "pickrate": 0.018683,
+      "avg_kills": 5.323,
       "avg_deaths": 5.555,
-      "avg_assists": 14.315,
-      "games": 3738
+      "avg_assists": 14.292,
+      "games": 3683
     },
     "abilities": [
       "Puddle Punch",
@@ -899,12 +899,12 @@
       "mobility"
     ],
     "stats": {
-      "winrate": 0.516084,
-      "pickrate": 0.010568,
-      "avg_kills": 9.119,
-      "avg_deaths": 7.166,
-      "avg_assists": 10.387,
-      "games": 2145
+      "winrate": 0.518776,
+      "pickrate": 0.010942,
+      "avg_kills": 9.169,
+      "avg_deaths": 7.146,
+      "avg_assists": 10.412,
+      "games": 2157
     },
     "abilities": [
       "Venom Snare",
@@ -925,12 +925,12 @@
       "sustain"
     ],
     "stats": {
-      "winrate": 0.484719,
-      "pickrate": 0.019668,
-      "avg_kills": 6.861,
-      "avg_deaths": 6.723,
-      "avg_assists": 10.963,
-      "games": 3992
+      "winrate": 0.485803,
+      "pickrate": 0.019651,
+      "avg_kills": 6.824,
+      "avg_deaths": 6.702,
+      "avg_assists": 10.955,
+      "games": 3874
     },
     "abilities": [
       "Alchemical Flask",
@@ -951,12 +951,12 @@
       "mobility"
     ],
     "stats": {
-      "winrate": 0.51141,
-      "pickrate": 0.030443,
-      "avg_kills": 7.104,
-      "avg_deaths": 5.484,
-      "avg_assists": 10.151,
-      "games": 6179
+      "winrate": 0.514868,
+      "pickrate": 0.030877,
+      "avg_kills": 7.151,
+      "avg_deaths": 5.467,
+      "avg_assists": 10.161,
+      "games": 6087
     },
     "abilities": [
       "Card Trick",
@@ -977,12 +977,12 @@
       "dash"
     ],
     "stats": {
-      "winrate": 0.48169,
-      "pickrate": 0.022738,
-      "avg_kills": 7.421,
-      "avg_deaths": 7.862,
-      "avg_assists": 13.001,
-      "games": 4615
+      "winrate": 0.485371,
+      "pickrate": 0.022365,
+      "avg_kills": 7.426,
+      "avg_deaths": 7.849,
+      "avg_assists": 12.991,
+      "games": 4409
     },
     "abilities": [
       "Power Slash",
